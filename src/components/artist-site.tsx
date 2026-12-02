@@ -24,6 +24,7 @@ import {
   socialLinks,
   spotifyArtistUrl,
   tiktokUrl,
+  whispersPresaveUrl,
   visualWorks,
   youtubeChannelUrl,
   youtubeUploadsPlaylistId,
@@ -181,6 +182,18 @@ export function ArtistSite() {
                 Open terminal
               </button>
             </div>
+            <div className="mt-4">
+              <a
+                href={whispersPresaveUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex h-12 items-center justify-center gap-2 rounded-lg border border-[#ffbe2e]/60 bg-[#ffbe2e]/10 px-5 text-sm font-semibold text-[#ffbe2e] backdrop-blur transition hover:bg-[#ffbe2e] hover:text-black"
+              >
+                <Sparkles className="h-4 w-4" />
+                Pre-save: Whispers of the Ancient Strings
+              </a>
+            </div>
+
             <div className="mt-4 flex flex-wrap items-center gap-3">
               <span className="text-xs font-semibold uppercase tracking-[0.26em] text-zinc-400">
                 Listen now
