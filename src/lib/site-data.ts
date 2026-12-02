@@ -31,6 +31,9 @@ export const instagramUrl = "https://www.instagram.com/nfazticmusic/";
 
 export const tiktokUrl = "https://www.tiktok.com/@nfaztic";
 
+export const whispersPresaveUrl =
+  "https://distrokid.com/hyperfollow/nfaztic/whispers-of-the-ancient-strings";
+
 export const navItems = [
   { label: "Music", target: "music" },
   { label: "Visuals", target: "visuals" },
