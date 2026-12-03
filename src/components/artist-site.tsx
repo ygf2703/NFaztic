@@ -190,7 +190,7 @@ export function ArtistSite() {
                 className="inline-flex h-12 items-center justify-center gap-2 rounded-lg border border-[#ffbe2e]/60 bg-[#ffbe2e]/10 px-5 text-sm font-semibold text-[#ffbe2e] backdrop-blur transition hover:bg-[#ffbe2e] hover:text-black"
               >
                 <Sparkles className="h-4 w-4" />
-                Pre-save: Whispers of the Ancient Strings
+                Listen now: Whispers of the Ancient Strings
               </a>
             </div>
 
